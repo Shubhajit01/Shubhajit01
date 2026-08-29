@@ -1,6 +1,6 @@
 # Shubhajit Chatterjee
 
-Senior Software Engineer at EPAM Systems, building full-stack and AI systems with TypeScript, React, Node.js, and Python.
+Senior Software Engineer at EPAM Systems, currently working with Uber as a client, building full-stack and AI systems with TypeScript, React, Node.js, and Python.
 
 I work across product interfaces, backend-for-frontend services, AI-assisted workflows, and Python services. Outside work, I build projects focused on stateful agents, application architecture, and end-to-end product design.
 
