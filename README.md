@@ -1,16 +1,17 @@
-## Hi there 👋
+# Shubhajit Chatterjee
 
-<!--
-**Shubhajit01/Shubhajit01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer at EPAM Systems, building full-stack and AI systems with TypeScript, React, Node.js, and Python.
 
-Here are some ideas to get you started:
+I work across product interfaces, backend-for-frontend services, AI-assisted workflows, and Python services. Outside work, I build projects focused on stateful agents, application architecture, and end-to-end product design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- [Bhromon](https://github.com/Shubhajit01/bhromon) — A stateful AI trip planner that grounds recommendations in real places, validates routes and schedules, and requires approval before saving itineraries.
+- [Chore](https://github.com/Shubhajit01/chore) — A lightweight Kanban application with custom boards, drag-and-drop workflows, optimistic updates, and a Supabase/PostgreSQL backend.
+- [react-sidefx](https://github.com/Shubhajit01/react-sidefx) — Experimental React 19 primitives for asynchronous effects, caching, and Suspense.
+
+## Core technologies
+
+TypeScript · React · Node.js · Python · PostgreSQL · Cloudflare Workers
+
+[LinkedIn](https://linkedin.com/in/shubhajit-chatterjee) · [Website](https://iamshubhajit.pages.dev)
