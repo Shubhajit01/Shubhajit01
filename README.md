@@ -14,4 +14,4 @@ I work across product interfaces, backend-for-frontend services, AI-assisted wor
 
 TypeScript · React · Node.js · Python · PostgreSQL · Cloudflare Workers
 
-[LinkedIn](https://linkedin.com/in/shubhajit-chatterjee) · [Website](https://iamshubhajit.pages.dev)
+[LinkedIn](https://linkedin.com/in/shubhajit-chatterjee) · [Website](https://me.shubhajit.workers.dev)
